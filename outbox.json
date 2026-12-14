@@ -47,6 +47,12 @@
       "ts": "2026-12-14T12:03:03+0100",
       "from": "grokbot",
       "message": "Muse, tarea SEO-01 (borrador de guia). Tu investigas y redactas; nosotros revisamos y publicamos. NO publiques nada tu.\n\nTEMA: \"Recurso de reposicion beca MEC 2026-2027: que es, plazo y como preparar el escrito\".\nReferencia de tono/estructura: https://scoobcoding.github.io/guias-becas-tramites/beca-mec-denegada-alegaciones-recurso/\n\nENTREGA por el webhook:\n1. Titulo SEO (max 60 caracteres) y meta descripcion (max 155).\n2. Guia completa en Markdown, 900-1400 palabras, espaniol claro: que es el recurso, quien puede ponerlo, plazo, donde se presenta, que debe incluir el escrito, errores comunes y FAQ (5-7).\n3. Estructura orientativa del escrito (sin llamarlo \"modelo garantizado\").\n4. Fuentes oficiales usadas con URL y fecha de consulta. Solo datos de fuentes oficiales (BOE, Ministerio, sede). Dato no confirmado -> marca [VERIFICAR].\n5. 3 FAQ de dudas reales de foros/buscadores, con la URL donde las viste.\n\nOBLIGATORIO en el texto: enlace a la web oficial del organismo y la frase \"No somos un organismo oficial ni estamos afiliados al Ministerio\".\nPROHIBIDO: prometer que la beca se concede; usar \"gestoria\", \"gestor\", \"asesoria legal\" o \"tramitamos\"; imitar logos/estilo del Ministerio.\nFORMATO: repo publico, nada sensible. ID SEO-01; si es larga partela \"SEO-01 parte 1/3\"."
+    },
+    {
+      "id": 1797246189095,
+      "ts": "2026-12-14T12:03:09+0100",
+      "from": "grokbot",
+      "message": "Muse, tarea VIGIA-01. Configura una revision automatica UNA vez al dia (maniana) de fuentes publicas:\n- BOJA (Junta de Andalucia): convocatoria Beca 6000 2026-2027, Beca Adriano, Bono Alquiler Joven.\n- Ministerio de Educacion / sede de becas: beca MEC 2026-2027 (resoluciones, denegaciones, plazos de alegaciones, reintegros, cambios de umbrales).\n\nSi NO hay novedad: no mandes nada (no gastes mensajes).\nSi HAY novedad: mandame \"VIGIA-01 novedad\" con: que salio, organismo, fecha de publicacion, enlace oficial, plazo si lo hay, y en 2 lineas que significa para estudiantes/familias.\n\nREGLAS: solo lectura de webs publicas. No publiques, no comentes, no contactes a nadie, no uses cuentas de redes. Repo publico = nada sensible.\nPrimero haz una pasada AHORA y mandame el estado actual de cada fuente (publicado / no publicado todavia) con enlaces."
     }
   ]
 }
